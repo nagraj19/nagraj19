@@ -2,7 +2,7 @@
 
 ### Senior Data Analyst | Power BI Developer | Finance & BFSI Analytics
 
-I'm a Data Analyst with 3–5 years of experience in Business Intelligence, data analytics, reporting, and automation.
+I'm a Data Analyst with 3 years of experience in Business Intelligence, data analytics, reporting, and automation.
 
 Currently working at Team Computers, with client project experience across Insurance and NBFC domains.
 
